@@ -1,0 +1,12 @@
+# Install a compatible CUDA-enabled PyTorch build separately
+# Version ranges are installation guidance, not historical per-run lockfiles
+numpy
+scipy
+scikit-learn
+mne
+pyriemann
+torch
+transformers
+accelerate
+safetensors
+sentencepiece
